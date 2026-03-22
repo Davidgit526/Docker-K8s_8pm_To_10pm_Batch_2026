@@ -1,0 +1,45 @@
+    1  docker --version
+    2  docker ps
+    3  docker images
+    4  docker --version
+    5  docker run -d --name netflix -p 80:80 daviddocker526/netflix-madhu:latest
+    6  docker ps
+    7  docker run -d --name net -p 8080:80 daviddocker526/netflix-madhu:latest
+    8  docker ps
+    9  docker rm -f $(docker ps -a)
+   10  docker rm -f $(docker ps -aq)
+   11  docker --version
+   12  git clone https://github.com/Davidgit526/getting-started.git
+   13  ls
+   14  cd getting-started/
+   15  ls
+   16  touch Dockerfile
+   17  ls
+   18  cat Dockerfile 
+   19  vi Dockerfile 
+   20  ls
+   21  docker images
+   22  docker build -t todo-app:v1.0.0 .
+   23  ls
+   24  docker images
+   25  docker run -d --name todo-app -p 3000:3000 todo-app:v1.0.0
+   26  docker ps
+   27  ls
+   28  docker stop todo-app
+   29  docker ps
+   30  docker ps -a
+   31  docker restart f5233944bc6f
+   32  docker ps
+   33  docker exec -it todo-app bash
+   34  ls
+   35  docker rm -f todo-app
+   36  docker ps -a
+   37  docker images
+   38  docker rmi todo-app:v1.0.0
+   39  docker images
+   40  docker build -t todo-app:v1.0.0 .
+   41  docker images
+   42  docker run -d --name todo-app -p 3000:3000 todo-app:v1.0.0
+   43  docker ps
+   44  docker inspect todo-app
+   45  history
