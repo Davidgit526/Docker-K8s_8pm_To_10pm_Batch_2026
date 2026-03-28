@@ -1,0 +1,70 @@
+    2  apt install docker.io -y
+    3  docker --version
+    4  git clone https://github.com/Davidgit526/getting-started.git
+    5  cd getting-started/
+    6  ls
+    7  docker pull daviddocker526/todo-app:v1.0.1
+    8  docker images
+    9  docker volume create todo-app-volume
+   10  docker volume ls
+   11  docker volume inspect todo-app-volume
+   12  cd /var/lib/docker/volumes
+   13  ls
+   14  cd todo-app-volume/
+   15  ls
+   16  cd _data/
+   17  ls
+   18  exit
+   19  ls
+   20  cd getting-started/
+   21  ls
+   22  docker run -dp 3000:3000 --mount type=volume,src=todo-app-volume,target=/etc/todos daviddocker526/todo-app:v1.0.1
+   23  docker ps
+   24  docker rm -f gracious_banzai
+   25  docker run -d --name todo-app -p 3000:3000 --mount type=volume,src=todo-app-volume,target=/etc/todos daviddocker526/todo-app:v1.0.1
+   26  docker ps
+   27  dokcer exec -it todo-app bash
+   28  docker exec -it todo-app bash
+   29  ls
+   30  curl -SL https://github.com/docker/compose/releases/download/v5.0.1/docker-compose-linux-x86_64 -o /usr/local/bin/docker-compose
+   31  chmod +x /usr/local/bin/docker-compose
+   32  dockeer-compose --version
+   33  docker-compose --version
+   34  ls
+   35  docker ps
+   36  ls
+   37  docker rm -f todo-app
+   38  ls
+   39  vi docker-compose.yaml
+   40  ls
+   41  cat docker-compose.yaml
+   42  ls
+   43  docker images
+   44  docker ps -a
+   45  ls
+   46  docker-compose up -d
+   47  ls
+   48  vi Dockerfile
+   49  ls
+   50  docker-compose up -d
+   51  docker images
+   52  docker ps
+   53  docker volume ls
+   54  dockeer network ls
+   55  docker network ls
+   56  docker-compose stop
+   57  docker-compose restart
+   58  docker-compose down
+   59  docker ps -a
+   60  docker images
+   61  ls
+   62  > Dockerfile
+   63  vi Dockerfile
+   64  ls
+   65  docker-compose up -d
+   66  docker images
+   67  docker-compose down
+   68  docker rmi $(docker images -q)
+   69  docker-compose up -d
+   70  docker images
+   71  history

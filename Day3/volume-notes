@@ -1,0 +1,38 @@
+docker tag:- 
+
+docker tag <i-name>  <docker-hub-username/i-name>
+
+Docker log in:-
+
+Docker push :-
+
+docker push <docker-hub-username/i-name>
+
+
+Why Volumes
+============
+
+	Ø To persist app data
+	Ø If u delete any container automatically app data also will be deleted 
+
+Wt is volume
+===========
+
+	Ø Volume is nothing but a directory 
+	Ø You are going to declare a dir as a volume
+	Ø If u delete container volume will be there, it will not deleted
+	Ø Volume always will create out of the file system due to this volume will not delete even  if u delete ur contianer.
+	Ø File system:- app code, lib, dep, config files, os-level file inside a container
+	Ø Volume will be created out of the container but still we have to attach that volume with the container.
+	Ø You can share one volume with n.of containers
+
+
+Named Volume
+=============
+
+	Ø We are going to give a meaningful name to the volume
+	Ø It is for prod use
+
+docker build -t > .
+
+docker run -d --name <c-name> -p <h-p:c-p> <i-name>

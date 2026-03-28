@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  todo-svc:   # svc name is mandator
+    build: .
+    image: todo-app:v1.0
+    container_name: todo-app  # container name is optional
+    ports:
+      - 3000:3000
+    environment:
+      - DB_HOST=mysql
+      - DB_USER=root
+      - DB_PASSWORD=secret
+      - DB_NAME=todo_db
+
+    depends_on:
+      - mysql
+
+  mysql:
+    image: mysql:8.0
+    container_name: mysql
+    ports:
+      - 3306:3306
+    environment:
+      - MYSQL_ROOT_PASSWORD=secret
+      - MYSQL_DATABASE=todo_db
+    volumes:
+      - todo-app-mysql:/var/lib/mysql
+
+
+volumes:
+  todo-app-mysql:
+
